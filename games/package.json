@@ -1,0 +1,138 @@
+const socket = io();
+
+const joinScreen = document.getElementById("join-screen");
+const gameScreen = document.getElementById("game-screen");
+const nameInput = document.getElementById("player-name");
+const roomInput = document.getElementById("room-code");
+const joinBtn = document.getElementById("join-btn");
+const startBtn = document.getElementById("start-btn");
+const roomTitle = document.getElementById("room-title");
+const playersList = document.getElementById("players-list");
+const statusEl = document.getElementById("status");
+const promptCard = document.getElementById("prompt-card");
+const judgeName = document.getElementById("judge-name");
+const roleMessage = document.getElementById("role-message");
+const handArea = document.getElementById("hand-area");
+const judgeArea = document.getElementById("judge-area");
+const winnerBanner = document.getElementById("winner-banner");
+
+let currentRoom = null;
+let myHand = [];
+let hasSubmitted = false;
+
+function setStatus(message) {
+  statusEl.textContent = message;
+}
+
+function clearCards() {
+  handArea.innerHTML = "";
+  judgeArea.innerHTML = "";
+}
+
+function renderRoom(room) {
+  currentRoom = room;
+  roomTitle.textContent = room.code;
+  judgeName.textContent = room.judgeName || "—";
+  promptCard.textContent = room.prompt || "Start a game to reveal the first prompt.";
+
+  playersList.innerHTML = "";
+  room.players.forEach((player) => {
+    const item = document.createElement("div");
+    item.className = "player-row";
+    const judgeBadge = player.id === room.judgeId ? " <span class='badge'>Judge</span>" : "";
+    item.innerHTML = `<span>${player.name}${judgeBadge}</span><strong>${player.score}</strong>`;
+    playersList.appendChild(item);
+  });
+
+  if (room.phase === "lobby") setStatus("Waiting in lobby. Start when at least 3 players join.");
+  if (room.phase === "submitting") setStatus(`${room.submissionCount}/${room.expectedSubmissions} jokes submitted.`);
+  if (room.phase === "judging") setStatus("Judge is choosing the funniest joke.");
+  if (room.phase === "gameOver") setStatus("Game over.");
+}
+
+function renderHand(hand, isJudge) {
+  clearCards();
+  winnerBanner.classList.add("hidden");
+  myHand = hand;
+  hasSubmitted = false;
+
+  if (isJudge) {
+    roleMessage.textContent = "You are the judge. Wait for everyone else to submit a joke, then pick the winner.";
+    return;
+  }
+
+  roleMessage.textContent = "Choose your funniest Yo Mama joke card for this prompt.";
+
+  myHand.forEach((joke) => {
+    const card = document.createElement("button");
+    card.className = "joke-card";
+    card.textContent = joke;
+    card.addEventListener("click", () => submitJoke(joke, card));
+    handArea.appendChild(card);
+  });
+}
+
+function submitJoke(joke, card) {
+  if (hasSubmitted) return;
+  hasSubmitted = true;
+  socket.emit("submitJoke", { joke });
+  [...document.querySelectorAll(".joke-card")].forEach((el) => el.disabled = true);
+  card.classList.add("selected");
+  roleMessage.textContent = "Joke submitted. Waiting for the judge.";
+}
+
+function renderJudgePhase(data) {
+  clearCards();
+  roleMessage.textContent = "Pick the winning roast. Submissions are anonymous until you choose.";
+
+  data.submissions.forEach((submission) => {
+    const card = document.createElement("button");
+    card.className = "joke-card judge-card";
+    card.textContent = submission.joke;
+    card.addEventListener("click", () => {
+      socket.emit("pickWinner", { submissionId: submission.submissionId });
+      [...document.querySelectorAll(".judge-card")].forEach((el) => el.disabled = true);
+    });
+    judgeArea.appendChild(card);
+  });
+}
+
+joinBtn.addEventListener("click", () => {
+  const name = nameInput.value.trim() || "Player";
+  const roomCode = roomInput.value.trim() || "FAMLY";
+  socket.emit("joinRoom", { name, roomCode });
+  joinScreen.classList.add("hidden");
+  gameScreen.classList.remove("hidden");
+});
+
+startBtn.addEventListener("click", () => {
+  socket.emit("startGame");
+});
+
+socket.on("roomUpdate", renderRoom);
+
+socket.on("newRound", ({ room, hand, isJudge }) => {
+  renderRoom(room);
+  renderHand(hand, isJudge);
+});
+
+socket.on("judgePhase", renderJudgePhase);
+
+socket.on("roundWinner", ({ winner, winningJoke, room }) => {
+  renderRoom(room);
+  clearCards();
+  winnerBanner.classList.remove("hidden");
+  winnerBanner.innerHTML = `<strong>${winner.name}</strong> wins the round!<br><span>“${winningJoke}”</span>`;
+  roleMessage.textContent = "Next round starts automatically.";
+});
+
+socket.on("gameOver", ({ winner, room }) => {
+  renderRoom(room);
+  clearCards();
+  winnerBanner.classList.remove("hidden");
+  winnerBanner.innerHTML = `🏆 <strong>${winner.name}</strong> wins the game!`;
+  roleMessage.textContent = "Press Start Game to play again.";
+});
+
+socket.on("statusMessage", setStatus);
+socket.on("errorMessage", setStatus);

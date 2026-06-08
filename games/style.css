@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yo Mama: Roast Royale</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section id="join-screen" class="panel hero-panel">
+      <p class="eyebrow">Party Card Game</p>
+      <h1>Yo Mama:<br />Roast Royale</h1>
+      <p class="subtitle">A real-time joke card game powered by the Yo Mama API. Match the funniest roast to the prompt and win the round.</p>
+
+      <div class="form-grid">
+        <label>
+          Display Name
+          <input id="player-name" placeholder="Rickelle" maxlength="24" />
+        </label>
+        <label>
+          Room Code
+          <input id="room-code" placeholder="FAMLY" maxlength="12" />
+        </label>
+      </div>
+
+      <button id="join-btn" class="primary-btn">Join Room</button>
+      <p class="hint">Share the same room code with friends. Minimum 3 players.</p>
+    </section>
+
+    <section id="game-screen" class="game-layout hidden">
+      <aside class="panel sidebar">
+        <div>
+          <p class="eyebrow">Room</p>
+          <h2 id="room-title">----</h2>
+        </div>
+
+        <div class="scoreboard">
+          <h3>Players</h3>
+          <div id="players-list"></div>
+        </div>
+
+        <button id="start-btn" class="primary-btn">Start Game</button>
+        <p id="status" class="status">Waiting in lobby.</p>
+      </aside>
+
+      <section class="panel play-area">
+        <div class="round-header">
+          <div>
+            <p class="eyebrow">Current Prompt</p>
+            <h2 id="prompt-card">Start a game to reveal the first prompt.</h2>
+          </div>
+          <div class="judge-pill">Judge: <span id="judge-name">—</span></div>
+        </div>
+
+        <div id="role-message" class="role-message">Join a room to begin.</div>
+
+        <div id="hand-area" class="cards-grid"></div>
+        <div id="judge-area" class="cards-grid"></div>
+
+        <div id="winner-banner" class="winner-banner hidden"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

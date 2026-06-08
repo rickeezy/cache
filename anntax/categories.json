@@ -1,0 +1,379 @@
+[
+  {
+    "id": 1,
+    "code": "CAT-I",
+    "label": "Linguistically Black",
+    "color": "#22c55e",
+    "summary": "AAVE is structurally present and normalized throughout the work.",
+    "definition": "The text or dialogue of the anime contains consistent, rule-governed African American Vernacular English (AAVE/Ebonics) grammatical structures used authentically—not as parody, pastiche, or stereotyped mimicry. Linguistic features appear across multiple characters or in sustained fashion from a central character.",
+    "inclusion_criteria": [
+      "Consistent use of AAVE grammar: zero copula ('He nice'), habitual 'be' ('She be doing that'), remote past 'been' ('I been knew')",
+      "Pragmatic compression and indirection consistent with AAVE discourse norms",
+      "Code-switching where AAVE is the unmarked, default register",
+      "Native pragmatic usage without translation distortion markers",
+      "Dialogue that would pass muster with a sociolinguist as authentic AAVE"
+    ],
+    "exclusion_criteria": [
+      "Isolated slang terms with no underlying grammatical structure",
+      "Dubbed dialogue that introduced AAVE without original-language support",
+      "Parody or caricature of Black speech",
+      "Single-character usage where the character is clearly framed as Other or comical"
+    ],
+    "evidence_required": [
+      "Transcript annotation citing specific grammatical features",
+      "At least 3 distinct AAVE grammatical structures identified per episode or arc",
+      "Expert review by a linguist familiar with AAVE morphosyntax"
+    ],
+    "example_titles": ["The Boondocks", "Afro Samurai", "Michiko & Hatchin"],
+    "example_character_types": [
+      "Huey Freeman — ideologically grounded, rhetorically precise AAVE",
+      "Riley Freeman — performative AAVE with authentic grammar",
+      "Michiko Malandro — AAVE cadence embedded in Brazilian Portuguese source"
+    ],
+    "scoring_guidance": {
+      "linguistic_authenticity": "8–10: consistent, multi-feature AAVE grammar",
+      "discourse_alignment": "7–10 if call-and-response and indirection patterns present",
+      "overall_confidence": "High (0.8–1.0) when original-language evidence supports claims"
+    },
+    "misclassification_warnings": [
+      "Dubbing can introduce AAVE not present in the original — always note dub vs. sub",
+      "Do not conflate hip-hop slang with AAVE grammar; they are not the same system",
+      "A Black creator does not automatically make the work Category I"
+    ]
+  },
+  {
+    "id": 2,
+    "code": "CAT-II",
+    "label": "Distributed AAVE",
+    "color": "#16a34a",
+    "summary": "AAVE appears at the character level, not globally across the text.",
+    "definition": "One or more specific characters exhibit AAVE grammar or pragmatic patterns consistently and competently, while the broader text does not operate in AAVE. The character's speech is respected within the diegesis—not marked as comic or deviant.",
+    "inclusion_criteria": [
+      "At least one character whose speech patterns demonstrate AAVE morphosyntax across multiple scenes",
+      "The character is not framed as a comedic vehicle for their speech style",
+      "Speech is competent, respected, and integrated into the world's logic"
+    ],
+    "exclusion_criteria": [
+      "Characters who use isolated slang for comic effect",
+      "Characters coded Black aesthetically but whose dialogue carries no AAVE features",
+      "Villainous or servile characters where AAVE functions as a Othering device"
+    ],
+    "evidence_required": [
+      "Scene-level annotation of AAVE features per character",
+      "Contextual analysis of how the character's speech is received in-world",
+      "Minimum 2 confirmed AAVE grammatical structures per character"
+    ],
+    "example_titles": ["Gachiakuta", "Cannon Busters", "Samurai Champloo"],
+    "example_character_types": [
+      "Mugen (Samurai Champloo) — kinetic speech, rhythmic compression, AAVE adjacency",
+      "Casey Turnbuckle (Cannon Busters) — Black-coded vernacular, aspirational framing",
+      "Rudo Grint (Gachiakuta) — marginalized speaker whose voice is central, not exotic"
+    ],
+    "scoring_guidance": {
+      "linguistic_authenticity": "5–8: demonstrable per-character AAVE features",
+      "discourse_alignment": "5–8 if pragmatic patterns (indirection, call-and-response) present",
+      "overall_confidence": "Medium-high (0.6–0.8)"
+    },
+    "misclassification_warnings": [
+      "A Black-presenting character with no AAVE features should not be assigned CAT-II",
+      "Distributed AAVE does not equal diluted AAVE — depth matters over breadth"
+    ]
+  },
+  {
+    "id": 3,
+    "code": "CAT-III",
+    "label": "Black Discourse Alignment",
+    "color": "#7c3aed",
+    "summary": "Meaning follows Black conversational logic without necessarily using AAVE grammar.",
+    "definition": "The communicative architecture of the anime follows Black discourse norms: meaning is often implicit, silence carries semantic weight, aggression can be relational rather than hostile, and loyalty is performed through speech acts rather than stated. These patterns may appear in translation or in Japanese-language originals that were clearly influenced by Black American communicative traditions.",
+    "inclusion_criteria": [
+      "Implicit communication as primary mode — what is not said matters as much as what is said",
+      "Insult or confrontational language used as relational calibration or affection",
+      "Silence marked as communicatively significant",
+      "Call-and-response dynamics between characters",
+      "Loyalty and hierarchy expressed through speech register shifts"
+    ],
+    "exclusion_criteria": [
+      "Works where implicit communication is explained away or framed as mysterious rather than socially legible",
+      "Generic minimalist dialogue (common in anime) that lacks specific Black discourse markers"
+    ],
+    "evidence_required": [
+      "Scene annotation identifying specific discourse events",
+      "Cross-reference with Black linguistics scholarship on discourse patterns",
+      "Multiple instances across at least 3 episodes or 1 arc"
+    ],
+    "example_titles": ["Tekkonkinkreet", "Tokyo Revengers", "Durarara!!"],
+    "example_character_types": [
+      "Shiro/Kuro (Tekkonkinkreet) — call-and-response pair, relational speech",
+      "Draken (Tokyo Revengers) — silence as power, minimal verbal expression of deep loyalty"
+    ],
+    "scoring_guidance": {
+      "discourse_alignment": "7–10 for consistent pattern presence",
+      "linguistic_authenticity": "2–5: discourse without grammar",
+      "overall_confidence": "Medium (0.5–0.75); harder to prove causality"
+    },
+    "misclassification_warnings": [
+      "Many anime use minimalism and silence — these must be distinguished from culturally specific Black discourse patterns",
+      "Correlation is not causation; cite specific Black discourse scholarship when classifying here"
+    ]
+  },
+  {
+    "id": 4,
+    "code": "CAT-IV",
+    "label": "Black Musical DNA",
+    "color": "#2563eb",
+    "summary": "Black music (jazz, hip-hop, funk, blues) structurally shapes narrative pacing and dialogue rhythm.",
+    "definition": "The soundtrack, sound design, or rhythmic structure of the anime is derived from African American musical traditions in ways that are not merely decorative—they shape how scenes breathe, how characters communicate, and how time is organized in the narrative.",
+    "inclusion_criteria": [
+      "Jazz, hip-hop, funk, blues, or R&B as primary compositional frame (not just background music)",
+      "Dialogue pacing that mirrors musical rhythmic structures",
+      "Sound used as substitute for exposition",
+      "Scenes where silence and rhythm carry more narrative weight than dialogue"
+    ],
+    "exclusion_criteria": [
+      "Works that use jazz or hip-hop as genre signaling only (e.g., one track over a montage)",
+      "Western music influence that does not specifically trace to Black musical traditions"
+    ],
+    "evidence_required": [
+      "Composer and soundtrack documentation",
+      "Scene-level analysis showing how music shapes narrative structure",
+      "Evidence that musical genre shapes dialogue timing, not just accompanies it"
+    ],
+    "example_titles": ["Cowboy Bebop", "Kids on the Slope", "Carole & Tuesday", "Samurai Champloo"],
+    "example_character_types": [
+      "Spike Spiegel (Cowboy Bebop) — jazz-cadenced laconic speech, syncopated timing",
+      "Kaoru Nishimi (Kids on the Slope) — speech rhythm mirrors jazz improvisation arc"
+    ],
+    "scoring_guidance": {
+      "musical_influence": "8–10: music governs structure, not just mood",
+      "linguistic_authenticity": "1–4: not primarily a linguistic category",
+      "overall_confidence": "High (0.75–0.95) when soundtrack analysis is documented"
+    },
+    "misclassification_warnings": [
+      "Hip-hop as a soundtrack does not automatically make a work CAT-IV — it must structurally influence the work",
+      "Do not conflate Yoko Kanno's jazz with Black musical authorship without noting that Black jazz is the source tradition"
+    ]
+  },
+  {
+    "id": 5,
+    "code": "CAT-V",
+    "label": "Black Athletic / Performance Lineage",
+    "color": "#0891b2",
+    "summary": "Black bodily storytelling traditions shape how movement and performance are framed.",
+    "definition": "The anime's depiction of athletic or physical performance draws on Black traditions of body-as-text: movement communicates social status, spiritual state, and relational positioning. Respect is conferred through endurance and style. Verbal minimalism accompanies kinetic expressiveness.",
+    "inclusion_criteria": [
+      "Movement as primary communicative mode",
+      "Athletic performance coded as survival, dignity, or resistance—not merely entertainment",
+      "Endurance and sacrifice framed in terms that echo Black athletic narratives of labor and dignity",
+      "Verbal minimalism paired with kinetic expressiveness"
+    ],
+    "exclusion_criteria": [
+      "Generic sports anime where athletic achievement is purely nationalistic or personal",
+      "Works where Black athletic tradition is aestheticized without its social or historical freight"
+    ],
+    "evidence_required": [
+      "Frame-level analysis of movement sequences",
+      "Thematic analysis connecting athletic framing to social/survival context",
+      "Documentation of creative team's stated or evident influences"
+    ],
+    "example_titles": ["Megalo Box", "Baki", "Ping Pong the Animation"],
+    "example_character_types": [
+      "Joe (Megalo Box) — boxing as dignity reclamation, survival ethic",
+      "Smile/Peco (Ping Pong) — athletic identity as existential positioning"
+    ],
+    "scoring_guidance": {
+      "structural_influence": "6–9 when survival/dignity framing is present",
+      "aesthetic_encoding": "5–8 for kinetic expressiveness",
+      "overall_confidence": "Medium (0.5–0.75); requires careful thematic evidence"
+    },
+    "misclassification_warnings": [
+      "Boxing or fighting anime are not automatically CAT-V",
+      "The social framing of athletic struggle matters as much as the sport itself"
+    ]
+  },
+  {
+    "id": 6,
+    "code": "CAT-VI",
+    "label": "Black Structural / Sociopolitical Influence",
+    "color": "#ea580c",
+    "summary": "Narrative systems reflect conditions historically experienced by Black communities.",
+    "definition": "The world-building, social structure, or narrative logic of the anime encodes conditions analogous to the Black historical experience: disposability, structural marginalization, survival economies, carceral logic, extrajudicial violence, or the politics of recognition.",
+    "inclusion_criteria": [
+      "World-building that positions certain groups as structurally disposable",
+      "Narratives of survival within systems designed for exclusion",
+      "Extrajudicial violence or carceral logic as ambient worldbuilding",
+      "Characters whose dignity is contested by the structural logic of the world"
+    ],
+    "exclusion_criteria": [
+      "Generic dystopias without specific structural encoding of racialized disposability",
+      "Works where oppression is universal rather than mapped onto specific social bodies"
+    ],
+    "evidence_required": [
+      "Structural analysis of the world's social hierarchy",
+      "Thematic analysis connecting narrative events to historically Black structural conditions",
+      "Creator statements or cultural reception evidence (where available)"
+    ],
+    "example_titles": ["Akira", "Dorohedoro", "Tokyo Godfathers", "Gachiakuta"],
+    "example_character_types": [
+      "Kaneda/Tetsuo (Akira) — post-colonial urban youth, disposability, state violence",
+      "Caiman (Dorohedoro) — identity erasure, survival in a world that discards bodies"
+    ],
+    "scoring_guidance": {
+      "structural_influence": "7–10 when specific historical parallels are documentable",
+      "diasporic_intentionality": "4–8 depending on creator intentionality evidence",
+      "overall_confidence": "Medium (0.55–0.80); interpretation must be grounded"
+    },
+    "misclassification_warnings": [
+      "Oppression themes alone do not constitute Black structural influence",
+      "Do not project specific racial identity onto ambiguous fictional groups without evidence",
+      "Japanese creators drawing on their own social context may produce structural parallels without Black influence"
+    ]
+  },
+  {
+    "id": 7,
+    "code": "CAT-VII",
+    "label": "Black Visual / Aesthetic Grammar",
+    "color": "#d97706",
+    "summary": "Black cultural aesthetics appear in visual design without necessarily informing discourse or structure.",
+    "definition": "The visual design, fashion, body language, poses, or stylistic vocabulary of the anime draws from Black aesthetic traditions—hip-hop fashion, jazz-era visual codes, Afrocentric design elements—in ways that go beyond incidental borrowing.",
+    "inclusion_criteria": [
+      "Fashion and visual design traceable to specific Black aesthetic movements",
+      "Body language and pose conventions borrowed from Black performative traditions",
+      "Visual style that functions as cultural citation (even if unattributed)"
+    ],
+    "exclusion_criteria": [
+      "Generic 'cool' aesthetics with no specific Black cultural trace",
+      "Works where Black aesthetics appear only in minor background characters or settings"
+    ],
+    "evidence_required": [
+      "Visual analysis with specific design citations",
+      "Reference to source aesthetics (e.g., specific hip-hop fashion eras, specific musical subcultures)",
+      "Documentation of creator influences where available"
+    ],
+    "example_titles": ["JoJo's Bizarre Adventure", "Bleach"],
+    "example_character_types": [
+      "DIO (JoJo) — visual citations from Black American fashion/music iconography",
+      "Ichigo Kurosaki (Bleach) — visual coded swagger, pose conventions"
+    ],
+    "scoring_guidance": {
+      "aesthetic_encoding": "6–10 when specific citations are identifiable",
+      "linguistic_authenticity": "0–2: not a linguistic category",
+      "overall_confidence": "Medium (0.5–0.70); visual evidence is interpretive"
+    },
+    "misclassification_warnings": [
+      "Cool aesthetics are not exclusively Black aesthetics",
+      "Visual borrowing without structural or linguistic influence should not be scored above CAT-VII",
+      "Araki (JoJo's creator) has cited Western rock music; trace the exact source carefully"
+    ]
+  },
+  {
+    "id": 8,
+    "code": "CAT-VIII",
+    "label": "Black Folklore / Trickster Logic",
+    "color": "#ca8a04",
+    "summary": "Black diasporic storytelling structures—trickster figures, oral tradition, performative survival—shape narrative logic.",
+    "definition": "The anime draws on narrative archetypes common in African and African diasporic oral traditions: the trickster who survives through wit and performance, exaggeration as rhetorical and social strategy, storytelling as power and protection, the transformation of powerlessness into narrative leverage.",
+    "inclusion_criteria": [
+      "Trickster figures whose deception is framed heroically or sympathetically",
+      "Exaggeration as a survival or social strategy (not mere comedy)",
+      "Oral or performative storytelling as meaningful action",
+      "Characters who convert social marginalization into rhetorical power"
+    ],
+    "exclusion_criteria": [
+      "Generic trickster tropes without specific Afro-diasporic resonance",
+      "Works where deception is purely villainous without the moral complexity of the trickster tradition"
+    ],
+    "evidence_required": [
+      "Narrative analysis connecting character function to trickster tradition",
+      "Citations from African diaspora folklore scholarship",
+      "Multiple instances of trickster logic across the work"
+    ],
+    "example_titles": ["One Piece", "Great Pretender"],
+    "example_character_types": [
+      "Usopp (One Piece) — lying as survival, storytelling as power, the underdog trickster",
+      "Makoto Edamura (Great Pretender) — con artistry as survival intelligence"
+    ],
+    "scoring_guidance": {
+      "diasporic_intentionality": "4–8 depending on traceable influence",
+      "structural_influence": "4–7",
+      "overall_confidence": "Medium-low (0.45–0.70); requires comparative folklore evidence"
+    },
+    "misclassification_warnings": [
+      "Trickster figures are cross-cultural; the Afro-diasporic trickster has specific characteristics",
+      "Do not assign CAT-VIII based on a character lying or being clever"
+    ]
+  },
+  {
+    "id": 9,
+    "code": "CAT-IX",
+    "label": "Diaspora / Afrofuturist Alignment",
+    "color": "#b45309",
+    "summary": "Explicit Black identity, Afrofuturism, or diasporic authorship grounds the work.",
+    "definition": "The anime is explicitly grounded in Black historical reality, Afrofuturist imagination, or diasporic cultural identity—either through direct subject matter (a Black historical figure, a Black future world) or through intentional authorial grounding.",
+    "inclusion_criteria": [
+      "Black historical figures as central subjects",
+      "Explicit Afrofuturist world-building",
+      "Creator statements or production documentation confirming diasporic intentionality",
+      "Works that engage directly with the politics of Black identity and recognition"
+    ],
+    "exclusion_criteria": [
+      "Works that happen to feature Black characters without engaging Black identity politics",
+      "Works where Afrofuturist aesthetics appear without Black intellectual tradition"
+    ],
+    "evidence_required": [
+      "Creator statements, interviews, or production documentation",
+      "Thematic analysis grounded in Afrofuturist theory",
+      "Cultural reception documentation from Black communities and critics"
+    ],
+    "example_titles": ["Yasuke", "Neo Yokio"],
+    "example_character_types": [
+      "Yasuke (Yasuke) — Black historical figure, identity and belonging in feudal Japan",
+      "Kaz Kaan (Neo Yokio) — Afro-diasporic elite, class/race tension, cosmopolitan Blackness"
+    ],
+    "scoring_guidance": {
+      "diasporic_intentionality": "7–10 when creator intent is documentable",
+      "overall_confidence": "High (0.75–0.95) when explicit grounding is confirmed"
+    },
+    "misclassification_warnings": [
+      "A Black character does not make a work CAT-IX — intentionality matters",
+      "Afrofuturist aesthetics borrowed without Afrofuturist intellectual grounding should be classified CAT-VII at most"
+    ]
+  },
+  {
+    "id": 10,
+    "code": "CAT-X",
+    "label": "False Positives",
+    "color": "#dc2626",
+    "summary": "Works incorrectly identified as Black-influenced due to surface-level signals.",
+    "definition": "Works that are frequently miscategorized as exhibiting Black linguistic, cultural, or structural influence based on superficial signals—slang without grammar, rap without AAVE, hyperbole without trickster logic, or aesthetic borrowing without cultural grounding.",
+    "inclusion_criteria": [
+      "Works that use isolated slang terms without underlying AAVE grammatical structure",
+      "Works with hip-hop soundtracks but no Black discourse alignment",
+      "Works where energy or intensity is mistaken for Black cultural encoding",
+      "Stereotyped mimicry of Blackness that lacks authentic linguistic or cultural grounding"
+    ],
+    "exclusion_criteria": [
+      "Works with genuine evidence of influence in any other category should be classified there, not here",
+      "This category is for works that should NOT be in categories I–IX"
+    ],
+    "evidence_required": [
+      "Documentation of the specific false-positive signals present",
+      "Explicit reasoning for why claimed influences do not meet evidentiary standards",
+      "Note which signals were misread and why"
+    ],
+    "example_titles": ["Naruto", "Dragon Ball Z"],
+    "example_character_types": [
+      "Rock Lee (Naruto) — intensity and fighting spirit ≠ Black cultural influence",
+      "Goku (DBZ) — power progression narrative ≠ Black structural influence"
+    ],
+    "scoring_guidance": {
+      "linguistic_authenticity": "0–2",
+      "overall_confidence": "High (0.8–1.0) that this is NOT Black-influenced at a structural level"
+    },
+    "misclassification_warnings": [
+      "Assigning CAT-X does not mean the work has no cultural merit",
+      "CAT-X is diagnostic, not dismissive — it protects the rigor of Categories I–IX",
+      "Works can be entertaining, influential, and globally popular while not exhibiting Black influence"
+    ]
+  }
+]
